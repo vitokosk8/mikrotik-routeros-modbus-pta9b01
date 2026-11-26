@@ -1,5 +1,7 @@
 # PTA9B01 PT100 temperature over Modbus RTU with a MikroTik KNOT
 
+🇬🇧 English · [🇪🇸 Español](README.es.md)
+
 Read a PT100 temperature probe through an Eletechsup **PTA9B01** RS-485 module,
 using a **MikroTik KNOT** (RouterOS 7) as the Modbus master. The temperature
 can be shown on the router console, published to MQTT, or read remotely over
